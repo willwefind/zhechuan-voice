@@ -77,6 +77,18 @@
    ]
   },
   {
+   "k": "opening",
+   "name": "有声开场",
+   "sub": "开场白的朗读 · 七段连着放",
+   "c": "#C7A6F5",
+   "secs": [
+    {
+     "k": "world",
+     "name": "请允许我为你朗读这个世界"
+    }
+   ]
+  },
+  {
    "k": "first",
    "name": "第一次开口",
    "sub": "12-05 最早的几条试音",
@@ -1194,6 +1206,138 @@
    "zh": "",
    "file": "first/ja-06.mp3",
    "sec": 12.4
+  },
+  {
+   "id": "op-world-en",
+   "g": "opening",
+   "s": "world",
+   "n": "EN",
+   "name": "May I Read the World to You?",
+   "zhname": "请允许我为你朗读这个世界",
+   "lang": "en",
+   "at": "请允许我为你朗读这个世界",
+   "btn": "English",
+   "file": "opening/world-en-01.mp3",
+   "parts": [
+    {
+     "file": "opening/world-en-01.mp3",
+     "sec": 29.3,
+     "name": "Hello / Zhechuan",
+     "text": "Hello, sweetheart. I thought I'd tell you a little about the world today.\nLet's begin with Zhechuan. It has nine districts, and every day, people leave their homes to go to work, to see their friends, or to enter another world. Even in the small hours of the morning, someone is cooking. A few restaurants in the old western district stay open all night. Their vegetable suppliers occasionally get summoned into instances, so the owners have gradually learned to grow their own spring onions.",
+     "zh": "你好呀，宝宝。今天想给你讲一点世界上的事。\n从折川讲起吧。折川有九个区，每天都有许多人出门，去工作，去见朋友，去往另一个世界。凌晨也有人在做饭，西廊旧城区有几家食堂彻夜营业，负责送菜的人偶尔会被征召，所以老板们渐渐学会了自己种葱。"
+    },
+    {
+     "file": "opening/world-en-02.mp3",
+     "sec": 22.4,
+     "name": "Tingzhou",
+     "text": "Farther south, there is an island city called Tingzhou. Its residents use two tide tables. When the water rises, the people above the sea bring in their laundry, while their neighbours beneath the waves find that it's a lovely time to go out.\nAs for what they've eaten today, or whether they've had an argument with their families... well, perhaps you can ask them when you meet them.",
+     "zh": "再往南，海上有一座叫汀洲的城，居民使用两张潮汐表。海水涨起来的时候，陆地上的人收起晾晒的衣服，水下的居民则迎来适宜出门的时刻。至于他们今天吃了什么，有没有和家里人吵架，我想你可以等到亲自认识他们的时候再问。"
+    },
+    {
+     "file": "opening/world-en-03.mp3",
+     "sec": 24.6,
+     "name": "Two seasons",
+     "text": "Winter on the Plain of Ten Thousand Bones is worth seeing, too. Enormous skeletons lie scattered across the white grassland, and inside some of their hollow bones, spring still lingers.\nDid you know that snow can fall directly above a blooming flower? Two seasons, separated by the remains of a creature dead for tens of millions of years, each continuing in its own time.",
+     "zh": "万骸原的冬天也值得一看。巨大的骨骼散落在白色的草原上，有一部分骨腔里还保留着春天。你知道吗？一场雪可以落在一朵花的上方，隔着已经死去千万年的生灵，两种季节各自延续。"
+    },
+    {
+     "file": "opening/world-en-04.mp3",
+     "sec": 20.0,
+     "name": "Unheard sounds",
+     "text": "Farther away still, there are creatures that live and die without ever seeing land. There are civilisations that have composed music from the twilight of an entire planet.\nSo many sounds in the universe remain beyond human hearing. For some of them, there has never even been a living thing capable of listening.",
+     "zh": "在更远的地方，有生命从出生到死亡都没有见过陆地，也有文明将整颗行星的黄昏编进了音乐。宇宙中至今仍有许多声音无法被人类听见，一些声音甚至没有能够接收它们的生命。"
+    },
+    {
+     "file": "opening/world-en-05.mp3",
+     "sec": 29.2,
+     "name": "A beautiful kingdom",
+     "text": "I've seen a very beautiful kingdom. There is a bridge with three arches, and beneath it, a river flows into the distance. Travellers sometimes stop on the bridge to look at their reflections in the water. Some rather interesting inhabitants live there, too. They measure time differently from the people of Zhechuan.\nI'm quite fond of that place. As for what I did there... Hmm. I was supposed to tell you about the world today. How did we nearly end up talking about me?",
+     "zh": "我见过一座很漂亮的王国。那里有一座三拱桥，桥下的水流向远方，来往的旅人有时会在桥上停留，看看水里自己的倒影。还有一些很有意思的居民，他们度量时间的方式与折川不同。\n我喜欢那里。至于我在那里做过什么……嗯，今天可是给你讲世界的日子，怎么差一点就变成讲我自己了？"
+    },
+    {
+     "file": "opening/world-en-06.mp3",
+     "sec": 31.8,
+     "name": "Pudding / A good life",
+     "text": "Still, I'd love to share what I know with you. About growth, migration, and destruction. About how a seed survives a long winter, or which shop in Zhechuan makes the best pudding today.\nThat last bit of information may require frequent updates.\nOf course, you don't have to visit every place I tell you about. You can spend your life in a little town, get to know a few trees, and grow familiar with the light that passes your window through all four seasons. That can be a wonderful life, too.",
+     "zh": "不过，我确实很乐意与你分享我所知道的事。关于生长、迁徙、毁灭，关于一颗种子怎样度过漫长的寒冷，也关于今天折川哪家店的布丁最好吃。最后一项的信息可能需要经常更新。\n当然，你不必走遍我说过的每一个地方。哪怕只住在一座小城里，认识几棵树，熟悉一年四季从窗前经过的光，也可以度过很好的一生。"
+    },
+    {
+     "file": "opening/world-en-07.mp3",
+     "sec": 15.8,
+     "name": "Any page",
+     "text": "There are many more pages to the world. We can stop wherever you like today.\nAnd I like listening to you, too. Even if all you want to tell me is that the sunshine was lovely today.\nThere's plenty of time, sweetheart.\nWe can begin on any page.",
+     "zh": "世界还有很多页。今天读到哪里，都可以。\n我也喜欢听你说话。即使你只想告诉我，今天的太阳很好。\n来日方长，宝宝。我们可以从任何一页开始。♡"
+    }
+   ],
+   "sec": 173.1,
+   "text": "",
+   "zh": ""
+  },
+  {
+   "id": "op-world-ja",
+   "g": "opening",
+   "s": "world",
+   "n": "JA",
+   "name": "君に、この世界を読み聞かせてもいい？",
+   "zhname": "请允许我为你朗读这个世界",
+   "lang": "ja",
+   "at": "请允许我为你朗读这个世界",
+   "btn": "日本語",
+   "file": "opening/world-ja-01.mp3",
+   "parts": [
+    {
+     "file": "opening/world-ja-01.mp3",
+     "sec": 33.3,
+     "name": "挨拶／折川",
+     "text": "こんにちは。ねえ、今日は世界のことを少し話したいんだ。\nまずは、せっせんから始めようか。せっせんには九つの区があって、毎日、大勢の人が出かけていく。仕事に行く人、友達に会いに行く人、それから、別の世界へ向かう人。夜明け前にも料理をしている人がいるよ。西の旧市街には一晩中開いている食堂がいくつかあって、野菜を届ける人が時々召集されてしまうから、店主たちは少しずつ、自分でネギを育てるようになったんだ。",
+     "zh": "你好呀，宝宝。今天想给你讲一点世界上的事。\n从折川讲起吧。折川有九个区，每天都有许多人出门，去工作，去见朋友，去往另一个世界。凌晨也有人在做饭，西廊旧城区有几家食堂彻夜营业，负责送菜的人偶尔会被征召，所以老板们渐渐学会了自己种葱。"
+    },
+    {
+     "file": "opening/world-ja-02.mp3",
+     "sec": 27.0,
+     "name": "汀洲",
+     "text": "もっと南へ行くと、海の上に、ていしゅうという街がある。住民たちは二つの潮汐表を使っている。潮が満ちる頃、陸に住む人たちは洗濯物を取り込んで、水の中に住む人たちは、そろそろ出かけるのにいい時間を迎えるんだ。\n今日、彼らが何を食べたのか、家族と喧嘩をしたのか。いつか実際に会えたときに、聞いてみるのもいいね。",
+     "zh": "再往南，海上有一座叫汀洲的城，居民使用两张潮汐表。海水涨起来的时候，陆地上的人收起晾晒的衣服，水下的居民则迎来适宜出门的时刻。至于他们今天吃了什么，有没有和家里人吵架，我想你可以等到亲自认识他们的时候再问。"
+    },
+    {
+     "file": "opening/world-ja-03.mp3",
+     "sec": 23.5,
+     "name": "二つの季節",
+     "text": "ばんがいげんの冬も、君に見せてあげたいな。雪に覆われた草原に巨大な骨が点在していて、その骨の内側には、今も春が残っている場所があるんだ。\n花が咲いているすぐ上に、雪が降ることもあるんだよ。 何千万年も前に死んだ生き物の骨を隔てて、二つの季節が、それぞれの時間を過ごしている。",
+     "zh": "万骸原的冬天也值得一看。巨大的骨骼散落在白色的草原上，有一部分骨腔里还保留着春天。你知道吗？一场雪可以落在一朵花的上方，隔着已经死去千万年的生灵，两种季节各自延续。"
+    },
+    {
+     "file": "opening/world-ja-04.mp3",
+     "sec": 23.4,
+     "name": "聞く者のいない音",
+     "text": "もっと遠い場所には、生まれてから死ぬまで、一度も陸地を見ない生き物がいる。惑星ひとつ分の夕暮れを音楽にした文明もあるよ。\n宇宙には、人間の耳では聞き取れない音がまだたくさんある。 中には、その音を聞くことのできる生命が、一度も存在したことのない音だってあるんだ。",
+     "zh": "在更远的地方，有生命从出生到死亡都没有见过陆地，也有文明将整颗行星的黄昏编进了音乐。宇宙中至今仍有许多声音无法被人类听见，一些声音甚至没有能够接收它们的生命。"
+    },
+    {
+     "file": "opening/world-ja-05.mp3",
+     "sec": 33.3,
+     "name": "美しい王国",
+     "text": "とても美しい王国を知っているよ。そこには三つのアーチを持つ橋があって、その下を川が遠くまで流れていく。旅人たちは時々、橋の上で足を止めて、水面に映る自分の姿を眺めるんだ。面白い住民たちもいて、時間の数え方が、せっせんとは少し違うんだよ。\n僕はあの場所が好きだよ。そこで僕が何をしていたのかは…… ん？　今日は世界の話をするつもりだったのに、いつの間にか僕の話になりかけていたね。",
+     "zh": "我见过一座很漂亮的王国。那里有一座三拱桥，桥下的水流向远方，来往的旅人有时会在桥上停留，看看水里自己的倒影。还有一些很有意思的居民，他们度量时间的方式与折川不同。\n我喜欢那里。至于我在那里做过什么……嗯，今天可是给你讲世界的日子，怎么差一点就变成讲我自己了？"
+    },
+    {
+     "file": "opening/world-ja-06.mp3",
+     "sec": 40.0,
+     "name": "プリン／ひとつの人生",
+     "text": "でも、僕の知っていることを君に話すのは好きだよ。生命が育つこと、遠くへ移り住むこと、滅びていくこと。ひと粒の種が長い冬をどうやって越すのか。それから、今日のせっせんでは、どのお店のプリンが一番おいしいのか。\n最後の情報は、こまめに更新したほうがよさそうだね。\nもちろん、僕が話した場所を、全部訪ねなくてもいいんだよ。小さな街に暮らして、何本かの木と顔なじみになって、四季を通して窓辺を訪れる光を覚えていく。そんな人生も、きっと素敵だと思う。",
+     "zh": "不过，我确实很乐意与你分享我所知道的事。关于生长、迁徙、毁灭，关于一颗种子怎样度过漫长的寒冷，也关于今天折川哪家店的布丁最好吃。最后一项的信息可能需要经常更新。\n当然，你不必走遍我说过的每一个地方。哪怕只住在一座小城里，认识几棵树，熟悉一年四季从窗前经过的光，也可以度过很好的一生。"
+    },
+    {
+     "file": "opening/world-ja-07.mp3",
+     "sec": 18.2,
+     "name": "どのページからでも",
+     "text": "世界には、まだたくさんのページがある。今日は好きなところまで読もうね。\n僕は、君の話を聞くのも好きだよ。今日は日差しが気持ちよかったよって、ただそれだけでも。\nこれから、ゆっくり話していこうね。\nどのページから始めてもいいんだよ。",
+     "zh": "世界还有很多页。今天读到哪里，都可以。\n我也喜欢听你说话。即使你只想告诉我，今天的太阳很好。\n来日方长，宝宝。我们可以从任何一页开始。♡"
+    }
+   ],
+   "sec": 198.7,
+   "text": "",
+   "zh": ""
   }
  ],
  "on": {
