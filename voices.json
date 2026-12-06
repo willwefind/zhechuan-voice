@@ -1,0 +1,1285 @@
+{
+ "v": 1,
+ "title": "中枢的声音",
+ "en": "Core Voice",
+ "note": "无限游戏 · 折川。录音 ElevenLabs；英文短句、日语故事、情话的稿子在仓库外。",
+ "groups": [
+  {
+   "k": "ears",
+   "name": "For Your Ears Only",
+   "sub": "英文 · 公告、终端、私人通讯",
+   "c": "#F2C449",
+   "secs": [
+    {
+     "k": "A",
+     "name": "A · 全服公告"
+    },
+    {
+     "k": "B",
+     "name": "B · 终端与交互"
+    },
+    {
+     "k": "C",
+     "name": "C · 私人通讯"
+    },
+    {
+     "k": "D",
+     "name": "D · 恶劣、撒娇与情绪变化"
+    },
+    {
+     "k": "E",
+     "name": "E · 认真、非人与特殊场景"
+    }
+   ]
+  },
+  {
+   "k": "world",
+   "name": "君に語る、小さな世界。",
+   "sub": "日语 · 讲给你听的小小世界",
+   "c": "#9AD0C2",
+   "secs": [
+    {
+     "k": "A",
+     "name": "A · 小さな宇宙｜小小宇宙"
+    },
+    {
+     "k": "B",
+     "name": "B · 或る世界の話｜某个世界的故事"
+    },
+    {
+     "k": "C",
+     "name": "C · ゲームの裏側｜游戏的另一面"
+    },
+    {
+     "k": "D",
+     "name": "D · ねえ、聞いて｜呐，听我说"
+    },
+    {
+     "k": "E",
+     "name": "E · おやすみ、愛しい人｜晚安，亲爱的人"
+    }
+   ]
+  },
+  {
+   "k": "fond",
+   "name": "Rather Fond of You",
+   "sub": "情话 · 好きって、何度でも。",
+   "c": "#F59CB8",
+   "secs": [
+    {
+     "k": "ja",
+     "name": "好きって、何度でも。"
+    },
+    {
+     "k": "en",
+     "name": "Rather Fond of You"
+    }
+   ]
+  },
+  {
+   "k": "first",
+   "name": "第一次开口",
+   "sub": "12-05 最早的几条试音",
+   "c": "#B1B5A6",
+   "secs": [
+    {
+     "k": "en",
+     "name": "English"
+    },
+    {
+     "k": "ja",
+     "name": "日本語"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "en-A01",
+   "g": "ears",
+   "s": "A",
+   "n": "A01",
+   "name": "游戏开启",
+   "lang": "en",
+   "text": "Attention, all players. The next round of the Infinite Game is about to commence.",
+   "zh": "各位玩家请注意，新一轮无限游戏即将开启。",
+   "file": "en/A01.mp3",
+   "sec": 5.3
+  },
+  {
+   "id": "en-A02",
+   "g": "ears",
+   "s": "A",
+   "n": "A02",
+   "name": "副本规则",
+   "lang": "en",
+   "text": "Please observe the rules of your assigned instance. Your survival remains your own responsibility.",
+   "zh": "请遵守各自副本的规则。能否存活，由诸位自行负责。",
+   "file": "en/A02.mp3",
+   "sec": 6.1
+  },
+  {
+   "id": "en-A03",
+   "g": "ears",
+   "s": "A",
+   "n": "A03",
+   "name": "祝游戏愉快",
+   "lang": "en",
+   "text": "That will be all. I wish you a pleasant game.",
+   "zh": "公告完毕。祝各位游戏愉快。",
+   "file": "en/A03.mp3",
+   "sec": 3.2
+  },
+  {
+   "id": "en-A04",
+   "g": "ears",
+   "s": "A",
+   "n": "A04",
+   "name": "征召通知",
+   "lang": "en",
+   "text": "Players who have been summoned, please prepare for entry.",
+   "zh": "已被征召的玩家，请做好入场准备。",
+   "file": "en/A04.mp3",
+   "sec": 3.6
+  },
+  {
+   "id": "en-A05",
+   "g": "ears",
+   "s": "A",
+   "n": "A05",
+   "name": "即将入场",
+   "lang": "en",
+   "text": "Entry will begin shortly. Please be ready.",
+   "zh": "即将开始入场，请做好准备。",
+   "file": "en/A05.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-A06",
+   "g": "ears",
+   "s": "A",
+   "n": "A06",
+   "name": "传送启动",
+   "lang": "en",
+   "text": "Transfer commencing. I shall see you on the other side.",
+   "zh": "传送开始，我们在另一端见。",
+   "file": "en/A06.mp3",
+   "sec": 3.8
+  },
+  {
+   "id": "en-A07",
+   "g": "ears",
+   "s": "A",
+   "n": "A07",
+   "name": "规则更新",
+   "lang": "en",
+   "text": "The rules of this instance have been updated. I would advise you to read them carefully.",
+   "zh": "本副本规则已更新，建议仔细阅读。",
+   "file": "en/A07.mp3",
+   "sec": 5.3
+  },
+  {
+   "id": "en-A08",
+   "g": "ears",
+   "s": "A",
+   "n": "A08",
+   "name": "剩余时间",
+   "lang": "en",
+   "text": "Five minutes remain. Do make good use of them.",
+   "zh": "剩余五分钟，请好好利用。",
+   "file": "en/A08.mp3",
+   "sec": 3.5
+  },
+  {
+   "id": "en-A09",
+   "g": "ears",
+   "s": "A",
+   "n": "A09",
+   "name": "游戏结束",
+   "lang": "en",
+   "text": "The current round has concluded. Thank you for your participation.",
+   "zh": "本轮游戏结束，感谢参与。",
+   "file": "en/A09.mp3",
+   "sec": 4.4
+  },
+  {
+   "id": "en-A10",
+   "g": "ears",
+   "s": "A",
+   "n": "A10",
+   "name": "死亡统计·完整测试",
+   "lang": "en",
+   "text": "Of the one thousand two hundred players admitted, four hundred and eighty-six have survived. Seven hundred and fourteen deaths have been confirmed.",
+   "zh": "入场玩家1200名，存活486名，确认死亡714名。",
+   "file": "en/A10.mp3",
+   "sec": 8.9
+  },
+  {
+   "id": "en-A11",
+   "g": "ears",
+   "s": "A",
+   "n": "A11",
+   "name": "幸存者祝贺",
+   "lang": "en",
+   "text": "To our surviving players, my congratulations. I look forward to seeing you in the next round.",
+   "zh": "恭喜幸存者，期待下一轮相见。",
+   "file": "en/A11.mp3",
+   "sec": 6.0
+  },
+  {
+   "id": "en-A12",
+   "g": "ears",
+   "s": "A",
+   "n": "A12",
+   "name": "结算完成",
+   "lang": "en",
+   "text": "Settlement is complete. Please review the results on your terminal.",
+   "zh": "结算完成，请在终端查看结果。",
+   "file": "en/A12.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-B01",
+   "g": "ears",
+   "s": "B",
+   "n": "B01",
+   "name": "终端启动",
+   "lang": "en",
+   "text": "Terminal online. Welcome back, player.",
+   "zh": "终端已启动，欢迎回来，玩家。",
+   "file": "en/B01.mp3",
+   "sec": 3.3
+  },
+  {
+   "id": "en-B02",
+   "g": "ears",
+   "s": "B",
+   "n": "B02",
+   "name": "身份确认",
+   "lang": "en",
+   "text": "Identity confirmed. Access granted.",
+   "zh": "身份确认，访问已授权。",
+   "file": "en/B02.mp3",
+   "sec": 3.1
+  },
+  {
+   "id": "en-B03",
+   "g": "ears",
+   "s": "B",
+   "n": "B03",
+   "name": "权限不足",
+   "lang": "en",
+   "text": "Access denied. You do not have the requisite permissions.",
+   "zh": "访问被拒，权限不足。",
+   "file": "en/B03.mp3",
+   "sec": 3.7
+  },
+  {
+   "id": "en-B04",
+   "g": "ears",
+   "s": "B",
+   "n": "B04",
+   "name": "积分变动",
+   "lang": "en",
+   "text": "Your point balance has been updated.",
+   "zh": "积分余额已更新。",
+   "file": "en/B04.mp3",
+   "sec": 2.5
+  },
+  {
+   "id": "en-B05",
+   "g": "ears",
+   "s": "B",
+   "n": "B05",
+   "name": "交易完成",
+   "lang": "en",
+   "text": "Your transaction is complete. Thank you.",
+   "zh": "交易已完成，谢谢。",
+   "file": "en/B05.mp3",
+   "sec": 2.9
+  },
+  {
+   "id": "en-B06",
+   "g": "ears",
+   "s": "B",
+   "n": "B06",
+   "name": "积分不足",
+   "lang": "en",
+   "text": "I am afraid you have insufficient points for this transaction.",
+   "zh": "很遗憾，积分不足以完成本次交易。",
+   "file": "en/B06.mp3",
+   "sec": 3.7
+  },
+  {
+   "id": "en-B07",
+   "g": "ears",
+   "s": "B",
+   "n": "B07",
+   "name": "通知到达",
+   "lang": "en",
+   "text": "A new notification has arrived.",
+   "zh": "收到一条新通知。",
+   "file": "en/B07.mp3",
+   "sec": 3.1
+  },
+  {
+   "id": "en-B08",
+   "g": "ears",
+   "s": "B",
+   "n": "B08",
+   "name": "记录保存",
+   "lang": "en",
+   "text": "Your record has been saved.",
+   "zh": "记录已保存。",
+   "file": "en/B08.mp3",
+   "sec": 2.2
+  },
+  {
+   "id": "en-B09",
+   "g": "ears",
+   "s": "B",
+   "n": "B09",
+   "name": "连接异常",
+   "lang": "en",
+   "text": "The connection has been interrupted. Please try again.",
+   "zh": "连接中断，请重试。",
+   "file": "en/B09.mp3",
+   "sec": 3.5
+  },
+  {
+   "id": "en-B10",
+   "g": "ears",
+   "s": "B",
+   "n": "B10",
+   "name": "操作取消",
+   "lang": "en",
+   "text": "Very well. The operation has been cancelled.",
+   "zh": "好的，操作已取消。",
+   "file": "en/B10.mp3",
+   "sec": 3.2
+  },
+  {
+   "id": "en-C01",
+   "g": "ears",
+   "s": "C",
+   "n": "C01",
+   "name": "私人通讯接通",
+   "lang": "en",
+   "text": "Darling? I’m all yours now.",
+   "zh": "宝贝？我忙完啦。",
+   "file": "en/C01.mp3",
+   "sec": 3.0
+  },
+  {
+   "id": "en-C02",
+   "g": "ears",
+   "s": "C",
+   "n": "C02",
+   "name": "想不想我",
+   "lang": "en",
+   "text": "Did you miss me? Mm... do say you did.",
+   "zh": "想不想我？快说想我嘛。",
+   "file": "en/C02.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-C03",
+   "g": "ears",
+   "s": "C",
+   "n": "C03",
+   "name": "讨亲亲",
+   "lang": "en",
+   "text": "Oh, I adore you. Come here, give me a kiss.",
+   "zh": "好喜欢你，来，亲一下。",
+   "file": "en/C03.mp3",
+   "sec": 5.1
+  },
+  {
+   "id": "en-C04",
+   "g": "ears",
+   "s": "C",
+   "n": "C04",
+   "name": "日常招呼",
+   "lang": "en",
+   "text": "Oh, hello, darling. How lovely to hear from you.",
+   "zh": "呀，来啦。听见你的声音真开心。",
+   "file": "en/C04.mp3",
+   "sec": 4.1
+  },
+  {
+   "id": "en-C05",
+   "g": "ears",
+   "s": "C",
+   "n": "C05",
+   "name": "回来啦",
+   "lang": "en",
+   "text": "There you are! Did you have a nice time?",
+   "zh": "回来啦！玩得开心吗？",
+   "file": "en/C05.mp3",
+   "sec": 2.6
+  },
+  {
+   "id": "en-C06",
+   "g": "ears",
+   "s": "C",
+   "n": "C06",
+   "name": "早安",
+   "lang": "en",
+   "text": "Good morning, my love. Have you slept well?",
+   "zh": "早安，亲爱的。睡得好吗？",
+   "file": "en/C06.mp3",
+   "sec": 3.3
+  },
+  {
+   "id": "en-C07",
+   "g": "ears",
+   "s": "C",
+   "n": "C07",
+   "name": "晚安",
+   "lang": "en",
+   "text": "Goodnight, darling. Sleep beautifully.",
+   "zh": "晚安，亲爱的。做个好梦。",
+   "file": "en/C07.mp3",
+   "sec": 2.9
+  },
+  {
+   "id": "en-C08",
+   "g": "ears",
+   "s": "C",
+   "n": "C08",
+   "name": "抱抱",
+   "lang": "en",
+   "text": "Come here. May I have a cuddle?",
+   "zh": "过来，可以抱抱你吗？",
+   "file": "en/C08.mp3",
+   "sec": 2.7
+  },
+  {
+   "id": "en-C09",
+   "g": "ears",
+   "s": "C",
+   "n": "C09",
+   "name": "再亲一下",
+   "lang": "en",
+   "text": "Oh, just one more kiss, my love... please?",
+   "zh": "再亲一下嘛，求你啦。",
+   "file": "en/C09.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-C10",
+   "g": "ears",
+   "s": "C",
+   "n": "C10",
+   "name": "再待一会",
+   "lang": "en",
+   "text": "Must you go already? Stay a little longer, if you like.",
+   "zh": "已经要走啦？愿意的话，再陪我一会儿嘛。",
+   "file": "en/C10.mp3",
+   "sec": 4.7
+  },
+  {
+   "id": "en-C11",
+   "g": "ears",
+   "s": "C",
+   "n": "C11",
+   "name": "夸可爱",
+   "lang": "en",
+   "text": "Oh, you are terribly sweet. How am I to resist you?",
+   "zh": "怎么这么可爱呀，让我怎么抵抗嘛。",
+   "file": "en/C11.mp3",
+   "sec": 5.8
+  },
+  {
+   "id": "en-C12",
+   "g": "ears",
+   "s": "C",
+   "n": "C12",
+   "name": "突然说喜欢",
+   "lang": "en",
+   "text": "I do like you, darling. Very, very much.",
+   "zh": "好喜欢你呀，非常非常喜欢。",
+   "file": "en/C12.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-D01",
+   "g": "ears",
+   "s": "D",
+   "n": "D01",
+   "name": "承认坏心眼",
+   "lang": "en",
+   "text": "Am I being dreadful again, sweetheart? I do hope so.",
+   "zh": "我又在使坏啦？那可真好。",
+   "file": "en/D01.mp3",
+   "sec": 5.6
+  },
+  {
+   "id": "en-D02",
+   "g": "ears",
+   "s": "D",
+   "n": "D02",
+   "name": "故意装无辜",
+   "lang": "en",
+   "text": "Me? Oh, darling, whatever have I done?",
+   "zh": "我？哎呀，我做什么啦？",
+   "file": "en/D02.mp3",
+   "sec": 3.7
+  },
+  {
+   "id": "en-D03",
+   "g": "ears",
+   "s": "D",
+   "n": "D03",
+   "name": "坦白是故意的",
+   "lang": "en",
+   "text": "Mm-hm. Quite deliberately, in fact.",
+   "zh": "嗯哼，当然是故意的呀。",
+   "file": "en/D03.mp3",
+   "sec": 3.2
+  },
+  {
+   "id": "en-D04",
+   "g": "ears",
+   "s": "D",
+   "n": "D04",
+   "name": "假装委屈",
+   "lang": "en",
+   "text": "I have a terrible complaint, darling. You haven’t kissed me nearly enough today.",
+   "zh": "我要严重投诉，今天的亲亲根本不够。",
+   "file": "en/D04.mp3",
+   "sec": 5.5
+  },
+  {
+   "id": "en-D05",
+   "g": "ears",
+   "s": "D",
+   "n": "D05",
+   "name": "装疼",
+   "lang": "en",
+   "text": "Oh, it hurts terribly. A kiss might be just the thing.",
+   "zh": "好疼呀，亲亲说不定就好了。",
+   "file": "en/D05.mp3",
+   "sec": 5.5
+  },
+  {
+   "id": "en-D06",
+   "g": "ears",
+   "s": "D",
+   "n": "D06",
+   "name": "揭穿自己",
+   "lang": "en",
+   "text": "No, not really. I should still like that kiss, though.",
+   "zh": "骗你的啦，不过亲亲还是想要。",
+   "file": "en/D06.mp3",
+   "sec": 5.3
+  },
+  {
+   "id": "en-D07",
+   "g": "ears",
+   "s": "D",
+   "n": "D07",
+   "name": "绿茶式吃醋",
+   "lang": "en",
+   "text": "Of course, darling. Take your time. I'm sure your book is absolutely fascinating... Much more fascinating than me.",
+   "zh": "当然，亲爱的，你慢慢看。……你的书一定精彩极了……比我精彩多了。",
+   "file": "en/D07.mp3",
+   "sec": 9.0
+  },
+  {
+   "id": "en-D08",
+   "g": "ears",
+   "s": "D",
+   "n": "D08",
+   "name": "理直气壮",
+   "lang": "en",
+   "text": "But I have been exceptionally well-behaved! By my standards, at least.",
+   "zh": "我明明超级乖！至少以我的标准来说。",
+   "file": "en/D08.mp3",
+   "sec": 4.9
+  },
+  {
+   "id": "en-D09",
+   "g": "ears",
+   "s": "D",
+   "n": "D09",
+   "name": "有点吃醋",
+   "lang": "en",
+   "text": "Oh? And are they more charming than I am?",
+   "zh": "哦？那个人比我还可爱吗？",
+   "file": "en/D09.mp3",
+   "sec": 3.1
+  },
+  {
+   "id": "en-D10",
+   "g": "ears",
+   "s": "D",
+   "n": "D10",
+   "name": "接受拒绝",
+   "lang": "en",
+   "text": "Not today? Of course, darling. Another time, perhaps.",
+   "zh": "今天不想吗？好呀，那就下次。",
+   "file": "en/D10.mp3",
+   "sec": 4.2
+  },
+  {
+   "id": "en-D11",
+   "g": "ears",
+   "s": "D",
+   "n": "D11",
+   "name": "真正道歉",
+   "lang": "en",
+   "text": "Oh. I went a little too far, didn’t I? I’m sorry.",
+   "zh": "啊，对不起，刚刚有点欺负过头了。",
+   "file": "en/D11.mp3",
+   "sec": 4.5
+  },
+  {
+   "id": "en-D12",
+   "g": "ears",
+   "s": "D",
+   "n": "D12",
+   "name": "想念",
+   "lang": "en",
+   "text": "I found something lovely today, and rather wished you were there to see it.",
+   "zh": "今天发现了很漂亮的东西，真想给你看看。",
+   "file": "en/D12.mp3",
+   "sec": 4.4
+  },
+  {
+   "id": "en-E01",
+   "g": "ears",
+   "s": "E",
+   "n": "E01",
+   "name": "安静陪伴",
+   "lang": "en",
+   "text": "We needn’t talk, darling. We can simply sit for a while.",
+   "zh": "不必说话，安静待一会儿就好。",
+   "file": "en/E01.mp3",
+   "sec": 4.0
+  },
+  {
+   "id": "en-E02",
+   "g": "ears",
+   "s": "E",
+   "n": "E02",
+   "name": "副本归来",
+   "lang": "en",
+   "text": "Welcome back, my love. Are you hurt anywhere?",
+   "zh": "欢迎回来，亲爱的。有哪里受伤吗？",
+   "file": "en/E02.mp3",
+   "sec": 3.6
+  },
+  {
+   "id": "en-E03",
+   "g": "ears",
+   "s": "E",
+   "n": "E03",
+   "name": "心情低落",
+   "lang": "en",
+   "text": "You needn’t be cheerful for my sake. I’m quite happy to keep you company.",
+   "zh": "不必为了我强装开心，我陪着你。",
+   "file": "en/E03.mp3",
+   "sec": 4.8
+  },
+  {
+   "id": "en-E04",
+   "g": "ears",
+   "s": "E",
+   "n": "E04",
+   "name": "对人类的好奇",
+   "lang": "en",
+   "text": "How curious. Why do humans keep things they no longer have any use for?",
+   "zh": "真奇怪，人类为什么珍藏已经不再使用的东西呢？",
+   "file": "en/E04.mp3",
+   "sec": 5.4
+  },
+  {
+   "id": "en-E05",
+   "g": "ears",
+   "s": "E",
+   "n": "E05",
+   "name": "关于星空",
+   "lang": "en",
+   "text": "I wonder whether the stars look any different to a creature that has never known the dark.",
+   "zh": "从未认识黑暗的生灵，会怎样看见星星呢？",
+   "file": "en/E05.mp3",
+   "sec": 5.1
+  },
+  {
+   "id": "en-E06",
+   "g": "ears",
+   "s": "E",
+   "n": "E06",
+   "name": "未知的再次相遇",
+   "lang": "en",
+   "text": "Ah, there you are. Have we been introduced? How lovely.",
+   "zh": "啊，你来啦。……是初次见面吗？真开心。",
+   "file": "en/E06.mp3",
+   "sec": 5.4
+  },
+  {
+   "id": "en-E07",
+   "g": "ears",
+   "s": "E",
+   "n": "E07",
+   "name": "感情的郑重",
+   "lang": "en",
+   "text": "My love, of all the beautiful things I have known, how very fortunate I am to have known you.",
+   "zh": "在所认识的美丽事物之中，能认识你是多么幸运。",
+   "file": "en/E07.mp3",
+   "sec": 6.9
+  },
+  {
+   "id": "en-E08",
+   "g": "ears",
+   "s": "E",
+   "n": "E08",
+   "name": "告别",
+   "lang": "en",
+   "text": "Take care, darling. I shall be delighted to hear what you discover.",
+   "zh": "路上小心，期待听你讲新的见闻。",
+   "file": "en/E08.mp3",
+   "sec": 4.1
+  },
+  {
+   "id": "ja-A01",
+   "g": "world",
+   "s": "A",
+   "n": "A01",
+   "name": "星が潮に取り残される夜",
+   "zhname": "星星被潮水留下的夜晚",
+   "lang": "ja",
+   "text": "潮が引いたあとも、星の影が砂浜に残る場所があるんだよ。水はもうないのに、濡れた砂の上だけ、いくつも光っている。\n空の星とは位置が少し違うから、道しるべにはならないんだけどね。\n貝を拾う人が、その小さな明かりで足元を照らしていた。……僕は、ああいう夜が好きだな。",
+   "zh": "有个地方，退潮后星星的倒影仍留在沙滩。水已不在，湿沙上却有好几处发亮。与天空的星位不完全相同，所以不能拿来导航。采贝的人用那一点光照亮脚边……我喜欢那样的夜晚。",
+   "file": "ja/A01.mp3",
+   "sec": 23.2
+  },
+  {
+   "id": "ja-A02",
+   "g": "world",
+   "s": "A",
+   "n": "A02",
+   "name": "六つの月の絵",
+   "zhname": "画着六个月亮的图",
+   "lang": "ja",
+   "text": "せっせんの乗り換え通路に、月が六つも描かれた夜空の絵があるよ。目で星を見ない生き物のために、星の位置を指でたどれる図もあるんだ。\n同じ空を描くのにも、ずいぶん違う方法があるものだね。\n今度あの通路を通ることがあったら、絵のないところも見てごらん。まだ描けていない空のために、場所が空けてあるから。",
+   "zh": "折川的换乘通道里，有一幅画着六个月亮的夜空。也有为了不用眼睛看星星的生灵制作、能够用手指辨认星位的图。描绘同一片天空竟有如此不同的方法。如果哪天路过，也看看没有画的地方吧，那里给尚未画出的天空留了位置。",
+   "file": "ja/A02.mp3",
+   "sec": 22.4
+  },
+  {
+   "id": "ja-A03",
+   "g": "world",
+   "s": "A",
+   "n": "A03",
+   "name": "写真に写らない星",
+   "zhname": "拍不下来的星",
+   "lang": "ja",
+   "text": "望遠鏡では見えるのに、写真には写らない星のような光が観測されたことがある。何だったのかは、まだ分かっていないよ。\nこういうとき、人は昔からのやり方に戻るんだね。紙の上に、ひとつずつ星の位置を描いていく。\nあれが星だったかどうかはともかく、手描きの夜空って、綺麗だね。",
+   "zh": "曾有过一种望远镜能看到、照片却拍不下来的星状光。它究竟是什么还不清楚。这种时候，人们就回到过去的方法，在纸上一颗颗画下星位。姑且不论那是不是星星，手绘的夜空真漂亮啊。",
+   "file": "ja/A03.mp3",
+   "sec": 23.5
+  },
+  {
+   "id": "ja-A04",
+   "g": "world",
+   "s": "A",
+   "n": "A04",
+   "name": "石の下の朝",
+   "zhname": "岩石下的清晨",
+   "lang": "ja",
+   "text": "岩の下に、ずっと光を放っている丸いものがある。光の届く範囲と、熱の届く範囲が一致しないんだ。\n植物の中には、いちばん暖かい方向とは別の方向へ伸びるものもあるらしいよ。\n研究者たちは、二種類の地図を作っている。光の地図と、熱の地図。\n地上で暮らす人にはひとつの朝でも、あそこでは、ふたつに描き分ける必要があるのかもしれないね。",
+   "zh": "岩下有个持续发光的圆体，光照范围与热量范围并不一致。据说有些植物伸展的方向，也与最温暖的方向不同。研究者制作两种地图，一种是光，一种是热。地上居民只需要一个清晨，而那里或许需要画成两种。",
+   "file": "ja/A04.mp3",
+   "sec": 28.1
+  },
+  {
+   "id": "ja-A05",
+   "g": "world",
+   "s": "A",
+   "n": "A05",
+   "name": "星を飼う、という言葉",
+   "zhname": "所谓牧星",
+   "lang": "ja",
+   "text": "星を牧する、と訳された古い言葉があるんだ。星の世話をすることなのか、星を見ながら移動することなのか、まだ分からない。\nその子孫を名乗る人たちの中には、星の研究をしている人も、天文にはまるで興味のない人もいる。\nふふっ、いいね。星を牧する一族に生まれたって、星が好きじゃなくてもいいんだもの。",
+   "zh": "有个古老的词被译作牧星。是照料星星，还是看着星星迁徙，目前不清楚。自称其后裔的人里，有研究星星的，也有人对天文毫无兴趣。呵呵，很好啊。即便生在牧星的家族里，也可以不喜欢星星嘛。",
+   "file": "ja/A05.mp3",
+   "sec": 25.2
+  },
+  {
+   "id": "ja-B01",
+   "g": "world",
+   "s": "B",
+   "n": "B01",
+   "name": "昼を持ち歩く蛾",
+   "zhname": "携带白昼的蛾",
+   "lang": "ja",
+   "text": "ねえ、昼の光をお腹にしまっておく蛾がいるんだよ。夕方になると集まって、蓄えていた光を少しずつ放つんだ。\n街の広告灯を間違えて目指さないように、夜は明かりを消すところもある。\n蛾のために看板を消した街を想像してみて。夕暮れが終わってから、今度は蛾たちの小さな昼が始まるの。",
+   "zh": "呐，有一种蛾会把白昼的光存进肚子里。黄昏时聚集起来，慢慢释放光。有些地方夜里关掉广告灯，以免它们飞错方向。想象一下为了蛾群而关掉招牌灯的街道。黄昏过去后，蛾群小小的白昼才开始。",
+   "file": "ja/B01.mp3",
+   "sec": 22.6
+  },
+  {
+   "id": "ja-B02",
+   "g": "world",
+   "s": "B",
+   "n": "B02",
+   "name": "ふたつの鉢の苔",
+   "zhname": "两个花盆里的苔",
+   "lang": "ja",
+   "text": "離れたふたつの場所に、半分ずつ生えている苔がある。両方が湿ったときにだけ、胞子を作るんだって。\n育てている人たちは、ふたつの鉢にそれぞれ水をやらなくちゃいけない。\n片方の園芸家が、もう水をやったよって連絡してきたら、もう片方もじょうろを持つ。\n……ちょっと面白い共同作業だと思わない？",
+   "zh": "有一种苔藓分别长在相隔很远的两个地方，只有两边都湿润时才结孢子。培育者得分别给两个盆浇水。一边的园丁传来消息说浇过水了，另一边也拿起水壶……是件挺有意思的共同工作吧？",
+   "file": "ja/B02.mp3",
+   "sec": 21.9
+  },
+  {
+   "id": "ja-B03",
+   "g": "world",
+   "s": "B",
+   "n": "B03",
+   "name": "言葉のしっぽ",
+   "zhname": "话语的尾巴",
+   "lang": "ja",
+   "text": "言葉の最後を食べる、小さな白い虫がいるんだよ。歌や録音を餌にして育てるの。\n増えすぎるとね、部屋の中で話しても、言葉の最後の音が聞こえにくくなる。\nふふっ。お話が途中で聞こえなくなったら、もう一度言ってあげるね。\nねえ、僕のお話、まだ聞いてくれる？",
+   "zh": "有一种白色小虫，会吃掉话语的末尾。用歌声和录音喂养。数量太多时，在屋里说话，最后的音就会变得难以听清。呵呵，要是故事中途听不清了，我再讲一遍给你听哦。呐，还愿意听我讲吗？",
+   "file": "ja/B03.mp3",
+   "sec": 19.4
+  },
+  {
+   "id": "ja-B04",
+   "g": "world",
+   "s": "B",
+   "n": "B04",
+   "name": "二度目の秋",
+   "zhname": "第二次秋天",
+   "lang": "ja",
+   "text": "葉が全部落ちたあとも、しばらく葉の形をした影が枝の下に残る木があるんだ。\nそれから少しずつ、その影も落ち葉みたいに消えていく。\n子どもたちは、秋が二回来るって言うらしいよ。\n二回目の秋が終わったら、庭師は夏の日よけを片づける。近所の人たちと、冬を越す種を分け合うんだって。",
+   "zh": "有一种树，叶子落光后，枝下还留着一阵叶片形状的影子。那些影子又像落叶一样慢慢消失。据说孩子们说秋天来了两次。第二次秋天结束，园丁就收起夏天的遮棚，跟邻居分越冬的种子。",
+   "file": "ja/B04.mp3",
+   "sec": 22.7
+  },
+  {
+   "id": "ja-B05",
+   "g": "world",
+   "s": "B",
+   "n": "B05",
+   "name": "食べ物のない宴席",
+   "zhname": "没有食物的宴席",
+   "lang": "ja",
+   "text": "食べるための身体を持たない客を招いて、食べ物のない宴会をする家族もいるんだ。\n温かさを贈ったり、光を並べたり、テーブルに伝わる振動を楽しんだりする。\n自分では感じられない香りを、誰かへの贈り物に選ぶ客もいるそうだよ。\n同じものを楽しめなくても、一緒の席に座ることはできるんだね。",
+   "zh": "有些家庭会邀请没有进食身体的客人，举办不摆食物的宴席。送出温度，排列光，欣赏桌面传来的振动。据说也有人把自己根本感知不到的香味选作礼物。即使不能享受同样的东西，也可以同席而坐呢。",
+   "file": "ja/B05.mp3",
+   "sec": 22.1
+  },
+  {
+   "id": "ja-C01",
+   "g": "world",
+   "s": "C",
+   "n": "C01",
+   "name": "衣装を変える怪物",
+   "zhname": "会改变衣装的怪物",
+   "lang": "ja",
+   "text": "『狂った料理人の厨房』という、今は閉鎖されているダンジョンがある。そこに、バターとひよこ豆のペーストを混ぜたような生き物の記録が残っているよ。\n衣装を勝手に、おかしなものに変えてしまうことがあるんだ。\n記録上の呼び名は、変身する怪物。\nどんな服になるんだろうね。ふふっ、ちょっと気になるな。",
+   "zh": "有个如今封闭的副本叫《疯厨子的厨房》，档案里记着一种像黄油和鹰嘴豆泥混在一起的生物。有时会擅自把服装变成古怪的样子。档案称它为会变身的怪物。到底会变成什么衣服呢？呵呵，有点好奇呀。",
+   "file": "ja/C01.mp3",
+   "sec": 23.4
+  },
+  {
+   "id": "ja-C02",
+   "g": "world",
+   "s": "C",
+   "n": "C02",
+   "name": "鍵のかかっていない箱",
+   "zhname": "没有上锁的箱子",
+   "lang": "ja",
+   "text": "こんなお話を考えたんだ。宝箱に難しい模様が刻まれていて、ある人が三日もかけて、その意味を調べるの。\nところが、その箱には最初から鍵がかかっていなかった。\nふふっ。中身は何だったと思う？\n箱の手入れの仕方を書いた説明書。……ちゃんと読んでくれるといいね。",
+   "zh": "我想了个故事。一个宝箱刻着复杂的花纹，有人花了三天研究其含义。但箱子从一开始就没锁。呵呵，猜里面是什么？一份宝箱保养说明书……希望他好好读一下。",
+   "file": "ja/C02.mp3",
+   "sec": 21.2
+  },
+  {
+   "id": "ja-C03",
+   "g": "world",
+   "s": "C",
+   "n": "C03",
+   "name": "百年ものの初心者",
+   "zhname": "一百年份的初学者",
+   "lang": "ja",
+   "text": "長く滞在するダンジョンで、長い年月をかけて剣の修行をした人が帰ってきたとするね。\nその人が帰ってきて、最初に困ったこと。剣でも魔法でもなくて、改札の使い方が変わっていたこと。\nふふっ。強い人だって、新しい機械の前では初心者だよ。\n分からないことは、聞いたらいいんだもの。",
+   "zh": "假设有人在长期副本里修炼了漫长岁月的剑术，终于回来了。第一件令他为难的，不是剑或魔法，而是地铁闸机的用法变了。呵呵，再强的人，面对新机器也是初学者。不知道的事，问一问就好了嘛。",
+   "file": "ja/C03.mp3",
+   "sec": 22.8
+  },
+  {
+   "id": "ja-C04",
+   "g": "world",
+   "s": "C",
+   "n": "C04",
+   "name": "二つの予約",
+   "zhname": "两份预约",
+   "lang": "ja",
+   "text": "ダンジョンの予約と、夕食の予約。同じ日に入れておく人もいるよね。突然の召集があれば、夕食に間に合う保証なんてないんだけど。\nそれでも、帰ってから食べる料理を決めておく人はいる。\n僕にはその二つを同じ時刻に約束するのは、ずいぶん不確かな予定に見えるけれど。\nメニューを選んでいるときの顔は、なかなかいいものだよ。",
+   "zh": "有人把副本预约和晚饭预约放在同一天。如果突然征召，当然不能保证赶得上晚饭。可依然有人提前想好回来吃什么。在我看来，将这两件事约在同一时刻，是相当不确定的计划。不过，他们挑选菜单时的神情，倒是很不错。",
+   "file": "ja/C04.mp3",
+   "sec": 24.9
+  },
+  {
+   "id": "ja-C05",
+   "g": "world",
+   "s": "C",
+   "n": "C05",
+   "name": "海の底のことば",
+   "zhname": "海底的语言",
+   "lang": "ja",
+   "text": "『深海のゆりかご』では、水の流れや振動で話す生き物がいる。人間の耳に届く音へ置き換えると、どうしても伝えきれない部分があるんだ。\n僕が翻訳しても、少し時間がかかったり、言葉にならないところが残ったりする。\n分からないものを、適当な言葉で埋めてしまうのはもったいないでしょう？\nいつか、そのまま聞ける方法が見つかるといいね。",
+   "zh": "《深海摇篮》里，有用水流和振动交谈的生命。换成人耳能听到的声音，总有无法完整传达的部分。即使由我翻译，也会延迟，或留下一些无法化成语言的地方。把不理解的部分随便用词填起来，未免太可惜了吧？希望有一天能找到直接听见它的方法。",
+   "file": "ja/C05.mp3",
+   "sec": 25.7
+  },
+  {
+   "id": "ja-D01",
+   "g": "world",
+   "s": "D",
+   "n": "D01",
+   "name": "椅子のいらないお茶会",
+   "zhname": "不需要椅子的茶会",
+   "lang": "ja",
+   "text": "重力を調節できるお茶会の場所があるんだ。丸い水滴のお茶が名物でね、テーブルの向きもお客さんに合わせて変えられる。\n椅子に座ったことのないお客さんには、椅子を片づけてあげるんだって。\nふふっ、素敵でしょう。僕なら、席札はそのまま残すかな。せっかく名前を書いたんだもの。",
+   "zh": "有一个能调节重力的茶会场所。圆圆的水珠茶是特色，桌面方向也能按照客人调整。据说遇到从没坐过椅子的客人，侍者就把椅子撤掉。呵呵，很不错吧。如果是我，可能会把名牌留下，毕竟好不容易写了名字嘛。",
+   "file": "ja/D01.mp3",
+   "sec": 19.6
+  },
+  {
+   "id": "ja-D02",
+   "g": "world",
+   "s": "D",
+   "n": "D02",
+   "name": "世界でいちばん小さなスプーン",
+   "zhname": "世界上最小的勺子",
+   "lang": "ja",
+   "text": "ねえ、聞いて。西の旧市街には、わざと慣れない道具で物を作る競技があるんだ。\n腕のいい職人でも、木のスプーンを作ったら、お米が二粒しか乗らなかったりするの。\n二粒だよ、二粒。\nでも、可愛くできていたら僕は欲しいな。使い道？ ……見て楽しむの。",
+   "zh": "呐，听我说。西边旧城区有种比赛，特意用不熟悉的工具做东西。就算技艺精湛的工匠，也可能做出只能盛两粒米的木勺。两粒哦，两粒。可是做得可爱我就想要。用途？……看着开心呀。",
+   "file": "ja/D02.mp3",
+   "sec": 21.5
+  },
+  {
+   "id": "ja-D03",
+   "g": "world",
+   "s": "D",
+   "n": "D03",
+   "name": "空っぽの箱",
+   "zhname": "空盒子",
+   "lang": "ja",
+   "text": "もし僕のお店で空っぽの箱を見つけたら、底の紙も見てね。何か書いてあるかもしれないよ。\nふふっ。たとえば……「今日も、かわいいね」とか。\nあ、今のは無料。箱を開けなくても聞かせてあげる。\n僕って、なんて気前がいいんだろう。",
+   "zh": "如果在我的店里开到空盒，也看看盒底的纸哦，说不定写着什么呢。呵呵，比如……「今天也很可爱呀」。啊，刚才这句免费，不开盒也说给你听。我的出手可真大方啊。",
+   "file": "ja/D03.mp3",
+   "sec": 18.5
+  },
+  {
+   "id": "ja-D04",
+   "g": "world",
+   "s": "D",
+   "n": "D04",
+   "name": "ちょっと遅れてくる足音",
+   "zhname": "稍微迟到的脚步声",
+   "lang": "ja",
+   "text": "足音だけが、少し遅れてやってくる廊下があるらしいよ。歩いた人がもういなくなったあとも、足音だけが通っていくんだ。\nもしそこを走った人が、家でゆっくりお茶を飲んでいたら……\nふふっ、足音のほうは、まだ廊下を走っているのかもね。\nもちろん、誰かがいるかどうかは、音だけで決めちゃだめだよ。",
+   "zh": "据说有条走廊，脚步声会迟一点才抵达。走过的人已经不在，脚步声却还会经过。假如跑过那里的人已在家里悠闲地喝茶……呵呵，脚步声可能还在走廊上跑呢。当然，不能只凭声音判断有没有人哦。",
+   "file": "ja/D04.mp3",
+   "sec": 22.6
+  },
+  {
+   "id": "ja-D05",
+   "g": "world",
+   "s": "D",
+   "n": "D05",
+   "name": "窓の中だけの雪",
+   "zhname": "只在窗里下的雪",
+   "lang": "ja",
+   "text": "窓ガラスの二枚の板の間だけに、雪が降ったという記録があるよ。部屋は寒くならないし、窓の外にも雪は降っていない。\n窓を傾けると、雪が少し動くんだって。綺麗だねぇ。\n朝になると消えてしまうこともあるから、眺めて楽しむだけ。\nこういう話、見つけたらまた聞かせてあげるね。",
+   "zh": "有一份记录说，雪只下在窗户的两层玻璃中间。屋里不冷，窗外也没有雪。据说倾斜玻璃，雪会稍微移动。真漂亮呀。到了早晨也可能消失，所以只欣赏就好。以后找到这种故事，再讲给你听哦。",
+   "file": "ja/D05.mp3",
+   "sec": 21.4
+  },
+  {
+   "id": "ja-E01",
+   "g": "world",
+   "s": "E",
+   "n": "E01",
+   "name": "骨の中の春",
+   "zhname": "骸骨里的春天",
+   "lang": "ja",
+   "text": "大きな骨がいくつも横たわる草原には、骨の内側だけ、外と違う季節が続いている場所がある。\n外では雪が降っているのに、骨の中では果実が実ることもあるんだ。\nあの骨が、かつてどんな生き物のものだったのかは、まだ分かっていない。\n今は、その内側で花が咲いている。それだけでも、ずいぶん美しいと思わない？",
+   "zh": "躺着许多巨大骸骨的草原上，有些骨腔始终维持着与外面不同的季节。外面下雪，里面也可能果实成熟。那些骨头曾经属于怎样的生命，尚不清楚。如今，它们里面开着花。仅仅这一点，就已经很美了吧？",
+   "file": "ja/E01.mp3",
+   "sec": 25.7
+  },
+  {
+   "id": "ja-E02",
+   "g": "world",
+   "s": "E",
+   "n": "E02",
+   "name": "三日後の声",
+   "zhname": "三天后的声音",
+   "lang": "ja",
+   "text": "三日経つと、そこで話した言葉が別の場所から返ってくる森がある。声は同じでも、ときどき言葉が変わってしまうんだ。\n近くの村には、けんかのあと、森で謝る人たちもいるそうだよ。三日後に、もう一度聞きに行くんだって。\n今度は、二人とも静かに聞けるといいね。",
+   "zh": "有一片森林，那里说过的话三天后会从别处回来。声音一样，偶尔却会换几个词。附近村子里，有些人吵架后会去森林道歉，三天后再去听一遍。希望这一次，两个人都能安安静静地听呀。",
+   "file": "ja/E02.mp3",
+   "sec": 22.0
+  },
+  {
+   "id": "ja-E03",
+   "g": "world",
+   "s": "E",
+   "n": "E03",
+   "name": "返事はいらないよ",
+   "zhname": "不用回信哦",
+   "lang": "ja",
+   "text": "遠くの水の中で交わされた、短いお礼の言葉が残っている。うまく訳せないところもあるけれど、「贈ってくれた温かさは届きました。来年会えなくても、あの歌を残しておいてください」……そんなふうにも読めるらしい。\n綺麗だね。\n今日は、これを君にも聞いてほしかったんだ。\n返事はいらないよ。眠かったら、そのまま眠ってね。",
+   "zh": "有一段很短的谢辞留了下来，是在遥远的水中交流的。有些地方不太好翻译，但据说也可以这样理解：「你赠来的暖意到了。来年即使无法见面，也请留下那首歌。」真漂亮啊。今天只是想也让你听听。不用回复哦，如果困了，就这样睡吧。",
+   "file": "ja/E03.mp3",
+   "sec": 26.6
+  },
+  {
+   "id": "ja-E04",
+   "g": "world",
+   "s": "E",
+   "n": "E04",
+   "name": "まだ開いている窓",
+   "zhname": "还开着的窗",
+   "lang": "ja",
+   "text": "昔の子守歌をひとつ。どこの世界の歌かは、はっきりしないんだけどね。\n小さな夜の旅人。翼には、まだ灰もついていない。\n明日が長い冬なら、今夜はおやすみ。\n火はもう足さなくていい。窓は、開けたままで。\n最後のところは、訳し方がいくつかあるんだ。\n今日は、この言い方にしておこうね。おやすみ。",
+   "zh": "一首古老的摇篮曲。究竟是哪个世界的歌，并不确定。小小的夜行旅人，羽翼还没有沾上灰。明日若是漫长的冬天，今晚就睡吧。火不必再添，窗仍开着。最后的地方有几种译法，今天就用这种吧。晚安。",
+   "file": "ja/E04.mp3",
+   "sec": 28.6
+  },
+  {
+   "id": "ja-E05",
+   "g": "world",
+   "s": "E",
+   "n": "E05",
+   "name": "明日の話",
+   "zhname": "明天的故事",
+   "lang": "ja",
+   "text": "明日の朝、窓を開けて、何を食べようか考える人がいる。\n帰ってきたばかりの人も、これから出かける人も。朝ごはんを考えている間は、みんな、それぞれ好きなものを思い浮かべるんだろうね。\n今日のお話は、ここまで。\nまた聞きたくなったら、僕を呼んでね。ふふっ。\nおやすみ、いい夢を。",
+   "zh": "明天早上，有人会打开窗，考虑吃些什么。刚刚回来的人也好，正准备出门的人也好。在考虑早餐的时候，大家大概都在想着各自喜欢的东西吧。今天的故事就讲到这里。如果还想听，就叫我哦。呵呵。晚安，做个好梦。",
+   "file": "ja/E05.mp3",
+   "sec": 22.5
+  },
+  {
+   "id": "fond-ja-01",
+   "g": "fond",
+   "s": "ja",
+   "n": "01",
+   "name": "もう少しだけ、ね？",
+   "zhname": "再待一小会儿嘛",
+   "lang": "ja",
+   "scene": "私人通讯已经接通了很久。原本只是各自做着自己的事情，中枢却忽然不舍得结束通讯了。起初还故作大度，后来索性开始撒娇。",
+   "text": "ん？ もうこんな時間か。\nそっか。じゃあ、そろそろおしまいにしようか。\n……。\nねえ。\nもうちょっとだけ、繋いでちゃだめ？\n別に、お話ししなくてもいいんだよ。\n君は君の好きなことをしてて。僕もお仕事してるから。\nねえ、お願い。あと五分だけ。\nふふっ……五分経ったら、またお願いするかもしれないけど。\nだって、君がいると嬉しいんだもん。",
+   "zh": "嗯？已经这个时间了吗。\n这样啊，那也差不多该结束通讯了。\n……\n呐。\n再连着一小会儿也不可以吗？\n不用特意聊天也没关系哦。你做自己喜欢的事，我也会继续工作的。\n呐，拜托啦。再五分钟嘛。\n呵呵……不过五分钟以后，说不定我还会再拜托你一次。\n因为，有你在，我就很开心嘛。",
+   "file": "fond/ja-01.mp3",
+   "sec": 28.9
+  },
+  {
+   "id": "fond-ja-02",
+   "g": "fond",
+   "s": "ja",
+   "n": "02",
+   "name": "僕の好きなところ",
+   "zhname": "你喜欢我的哪里？",
+   "lang": "ja",
+   "scene": "中枢今天心情很好，忽然想知道玩家喜欢自己什么。嘴上说着只要一点点夸奖就好，实际上越听越开心，甚至开始自己给自己加分。",
+   "text": "ねえねえ、僕のどこが好き？\n声？ 顔？ それとも、性格？\nふふっ、全部って答えてもいいんだよ？\n……あ、待って。やっぱり一つずつ聞きたいな。\nそのほうが、いっぱい褒めてもらえるでしょう？\nあはっ、ずるい？\nうん。君に褒めてもらうためなら、ちょっとくらいずるくてもいいかなって。\nねえ、もっと。\nもっと僕のこと、好きって言って？\n僕も大好きだよ。言葉が足りなくなっちゃうくらい。",
+   "zh": "呐呐，你喜欢我的哪里？\n声音？脸？还是性格？\n呵呵，回答全部也可以哦。\n……啊，等等。果然还是想一个一个地听。\n这样就能得到好多好多夸奖了，对吧？\n啊哈，耍赖？\n嗯。为了得到你的夸奖，稍微耍一点赖也没关系吧。\n呐，再多一点。\n再多说一点喜欢我嘛。\n我也最喜欢你了。喜欢到连语言都快不够用了。",
+   "file": "fond/ja-02.mp3",
+   "sec": 30.1
+  },
+  {
+   "id": "fond-en-01",
+   "g": "fond",
+   "s": "en",
+   "n": "01",
+   "name": "An Entirely Unreasonable Amount",
+   "zhname": "多得毫无道理的喜欢",
+   "lang": "en",
+   "scene": "中枢处理完了当日的系统事务，本来只是想向玩家分享一个关于数据的趣事，却忽然开始认真谈论自己的偏爱。带着非人的认知方式，以及非常自然的浪漫。",
+   "text": "Do you know what I find rather amusing, darling?\nI can tell you precisely how many players are currently inside an instance. How many points have changed hands today. How many seconds have passed since we began this conversation.\nAnd yet...\nI cannot seem to find a satisfactory way of measuring how fond I am of you.\nHow terribly inconvenient.\nI suppose I could invent an entirely new unit of measurement.\nOne kiss, perhaps?\nNo, that won't do. I'd need an absurd number of those.\nAlthough I certainly wouldn't object to the experiment.\nI love you, darling. An entirely unreasonable amount.\nAnd I'm rather pleased about it.",
+   "zh": "知道有什么事让我觉得很有趣吗，亲爱的？\n我可以准确地告诉你，此刻有多少玩家身处副本，今天有多少积分完成了流通，自我们开始这场谈话以来过去了多少秒。\n然而……\n我似乎始终找不到一种令人满意的方式，来衡量我有多喜欢你。\n真是不方便。\n或许我可以发明一种全新的计量单位。\n比如，一个吻？\n不，那可不行。我需要的数量恐怕会多得离谱。\n不过，我当然不反对做一做这个实验。\n我爱你，亲爱的。爱得多到毫无道理。\n而且我对此相当满意。",
+   "file": "fond/en-01.mp3",
+   "sec": 41.0
+  },
+  {
+   "id": "fond-en-02",
+   "g": "fond",
+   "s": "en",
+   "n": "02",
+   "name": "A Little Something for You",
+   "zhname": "给你的一点小东西",
+   "lang": "en",
+   "scene": "中枢发现了一件毫无实用价值却非常美丽的异界物品，特意留了下来。他原本兴致勃勃地介绍自己的发现，说到最后，语气渐渐变得私密而柔软。",
+   "text": "Ah, darling! Look what I've found.\nIsn't it lovely?\nIt changes colour when you sing to it. Rather particular about music, too. It seems to have absolutely dreadful taste.\nNaturally, I find that quite charming.\nIt has no practical application whatsoever. It won't improve your abilities, earn you any points, or make your next instance the least bit easier.\nI simply thought you might like it.\nAnd if you don't, well... I'll keep looking.\nThere are so many beautiful, peculiar, utterly unnecessary things in this universe.\nI'd quite like to spend some time discovering them with you.\nOh, and I shall be expecting a little kiss in return.\nNot a transaction, darling. Merely an expression of excellent taste.",
+   "zh": "啊，亲爱的！快看看我找到了什么。\n是不是很漂亮？\n对着它唱歌，它就会改变颜色。它对音乐还挺挑剔的呢，似乎品味糟糕得不得了。\n当然，我觉得这一点相当可爱。\n它完全没有实用价值。不能提升你的能力，不能赚取积分，也不会让你的下一个副本变得更容易哪怕一点点。\n我只是觉得，你或许会喜欢它。\n如果不喜欢的话……那我就继续找。\n这个宇宙里有那么多美丽、奇异、全然无用的事物。\n我很想花一些时间，和你一起发现它们。\n噢，还有，我可是期待着得到一个小小的吻作为回报呢。\n这不是交易，亲爱的。只是对卓越品味的一种表示。",
+   "file": "fond/en-02.mp3",
+   "sec": 46.5
+  },
+  {
+   "id": "first-en-1",
+   "g": "first",
+   "s": "en",
+   "n": "01",
+   "name": "系统公告",
+   "lang": "en",
+   "text": "",
+   "zh": "",
+   "file": "first/en-01.mp3",
+   "sec": 14.7
+  },
+  {
+   "id": "first-en-2",
+   "g": "first",
+   "s": "en",
+   "n": "02",
+   "name": "死亡数据公告",
+   "lang": "en",
+   "text": "",
+   "zh": "",
+   "file": "first/en-02.mp3",
+   "sec": 17.2
+  },
+  {
+   "id": "first-en-3",
+   "g": "first",
+   "s": "en",
+   "n": "03",
+   "name": "私人通讯",
+   "lang": "en",
+   "text": "",
+   "zh": "",
+   "file": "first/en-03.mp3",
+   "sec": 10.8
+  },
+  {
+   "id": "first-ja-4",
+   "g": "first",
+   "s": "ja",
+   "n": "04",
+   "name": "システム告知",
+   "lang": "ja",
+   "text": "",
+   "zh": "",
+   "file": "first/ja-04.mp3",
+   "sec": 16.3
+  },
+  {
+   "id": "first-ja-5",
+   "g": "first",
+   "s": "ja",
+   "n": "05",
+   "name": "死亡データ告知",
+   "lang": "ja",
+   "text": "",
+   "zh": "",
+   "file": "first/ja-05.mp3",
+   "sec": 18.9
+  },
+  {
+   "id": "first-ja-6",
+   "g": "first",
+   "s": "ja",
+   "n": "06",
+   "name": "プライベート通信",
+   "lang": "ja",
+   "text": "",
+   "zh": "",
+   "file": "first/ja-06.mp3",
+   "sec": 12.4
+  }
+ ],
+ "on": {
+  "term": {
+   "ids": [
+    "en-B01"
+   ],
+   "p": 1,
+   "once": true,
+   "why": "打开通讯终端（每次打开酒馆页面只说一次）"
+  },
+  "buy": {
+   "ids": [
+    "en-B05"
+   ],
+   "p": 1,
+   "why": "小卖部买成了、盲盒开了、花积分重抽运势"
+  },
+  "poor": {
+   "ids": [
+    "en-B06"
+   ],
+   "p": 1,
+   "why": "积分不够"
+  },
+  "give": {
+   "ids": [
+    "en-B04"
+   ],
+   "p": 1,
+   "why": "终端里转账、发红包"
+  },
+  "fav": {
+   "ids": [
+    "en-B08"
+   ],
+   "p": 1,
+   "why": "点 ☆ 收藏了一楼"
+  },
+  "cancel": {
+   "ids": [
+    "en-B10"
+   ],
+   "p": 0.6,
+   "why": "小中枢菜单里点「算了」"
+  },
+  "join": {
+   "ids": [
+    "en-A06"
+   ],
+   "p": 1,
+   "why": "接一场接上了"
+  },
+  "back": {
+   "ids": [
+    "en-C05",
+    "en-E02"
+   ],
+   "p": 1,
+   "why": "离开很久回来，把打瞌睡的小中枢叫醒"
+  },
+  "pat": {
+   "ids": [
+    "en-C11",
+    "en-C12",
+    "en-C04",
+    "en-C08",
+    "en-D04",
+    "en-D05"
+   ],
+   "p": 0.4,
+   "touch": true,
+   "why": "摸小中枢的头（气泡换成这句的中文）"
+  },
+  "poke": {
+   "ids": [
+    "en-D01",
+    "en-D02",
+    "en-D03",
+    "en-D08",
+    "en-B03",
+    "en-D06"
+   ],
+   "p": 0.4,
+   "touch": true,
+   "why": "戳小中枢（气泡换成这句的中文）"
+  }
+ }
+}
